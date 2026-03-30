@@ -1,0 +1,1 @@
+import{a as t,j as o}from"./main-BNgzdtJv.js";import{T as r}from"./TournamentApp-CV14uLjh.js";function s(){const{tournamentId:e}=t.useParams();return o.jsx(r,{tournamentId:e,defaultView:"players",lockView:!0})}export{s as component};

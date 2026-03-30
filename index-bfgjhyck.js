@@ -1,0 +1,1 @@
+import{R as t,j as e}from"./main-BNgzdtJv.js";import{T as n}from"./TournamentApp-CV14uLjh.js";function m(){const{id:o}=t.useSearch();return e.jsx(n,{tournamentId:o,defaultView:"admin"})}export{m as component};
